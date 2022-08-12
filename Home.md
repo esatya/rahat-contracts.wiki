@@ -5,4 +5,4 @@ Rahat has a set of contracts to manages funds and decentralized community.
 - [rahat-agency](rahat-agency)
 - [rahat-agency-project](rahat-agency-project)
 - [rahat-dao](rahat-dao)
-- [rahat-dao-members](rahat-dao-members)
+- [rahat-dao-phone-registry](rahat-dao-phone-registry)
