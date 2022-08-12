@@ -1,1 +1,0 @@
-This custom ERC20 tokens can be used by agency to create their own tokens for projects.
