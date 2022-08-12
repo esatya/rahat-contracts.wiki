@@ -1,7 +1,7 @@
 # Rahat Contracts
 Rahat has a set of contracts to manages funds and decentralized community.
 ## Contracts
-- rahat-erc20
-- rahat-agency
-- rahat-dao
-- rahat-dao-members
+- [rahat-agency-erc20](rahat-agency-erc20)
+- [rahat-agency](rahat-agency)
+- [rahat-dao](rahat-dao)
+- [rahat-dao-members](rahat-dao-members)
