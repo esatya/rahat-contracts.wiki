@@ -22,7 +22,7 @@ While deploying the contract, managers wallets are set. In future, manager actio
 - Vendor can apply to be part of DAO. Manager approves them.
 - Once approved, vendor can request token from beneficiary using vendor app.
 
-## FSP
+## Financial Service Providers (FSPs)
 - Vendor can apply to be part of DAO. Manager approves them.
 - Once approved, vendor can request token from beneficiary.
 - For banked beneficiary FSP can transfer fund from DAO's bank account to beneficiary account. Since this is an off-chain transaction, FSP must request token from beneficiary balance. This request is approved in bulk by DAO manager or beneficiary themselves
