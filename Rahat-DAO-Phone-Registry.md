@@ -7,7 +7,10 @@ DAO address is used as admin for this contract.
 
 ## Functions
 ```sol
+//map phone to wallet
 function mapPhoneToWallet(string memory _phone, address _wallet)
+
+//map wallet to phone
 function mapWalletToPhone(address _wallet, string memory _phone)
 ```
  
