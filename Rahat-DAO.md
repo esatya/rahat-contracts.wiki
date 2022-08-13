@@ -31,3 +31,6 @@ While deploying the contract, managers wallets are set. In future, manager actio
 - Beneficiaries can use allocated balance to spend at vendor.
 - Beneficiaries can use allocated balance to get local currency from FSP. 
 - Beneficiaries provide OTP/PIN to approve token requested by Vendor or FSP.
+
+## System User
+- Set PIN hash to token request transaction.
