@@ -1,4 +1,4 @@
-This custom ERC20 tokens is used by agency to track the distribution of its fund to different DAOs. This token can only be transferred by agency contract. This means when this token is transferred to the wallet not controlled by agency contract, it is considered as burnt.
+This custom ERC20 tokens is used by agency to track the distribution of its fund to different DAOs. This token transferred to DAOs via agency project contract.
 # Setup
 This contract extends three standard contracts
 - ERC20
