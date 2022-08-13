@@ -3,3 +3,5 @@ Rahat DAO represents a community. Community could be a village, group of individ
 - Managers
 - Vendors
 - FSP (Financial Service Providers)
+
+***Manjik, for now NO DAO Token hai***
